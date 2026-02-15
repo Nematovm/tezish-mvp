@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TezIsh — Qarshi/Qashqadaryo uchun tezkor ish platformasi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ========== LANDING PAGE ========== -->
+<div id="landing-page" class="page active">
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="logo">Tez<span>Ish</span></div>
+    <button class="btn btn-outline" onclick="showPage('register')">Kirish</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">🔥 Qarshi & Qashqadaryo uchun</div>
+    <h1 class="hero-title">Bugun kerak — <br><span class="accent">Bugun topamiz</span></h1>
+    <p class="hero-sub">Bir kunlik ishlar, yaqin mahalla ishchilar va skill video orqali ishonchli yollash platformasi</p>
+    <div class="hero-btns">
+      <button class="btn btn-green" onclick="gotoRegister('worker')">🟢 Ish topish</button>
+      <button class="btn btn-blue" onclick="gotoRegister('employer')">🔵 Ishchi topish</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><strong>500+</strong><span>Faol ishchi</span></div>
+      <div class="stat"><strong>1 soat</strong><span>O'rtacha topish vaqti</span></div>
+      <div class="stat"><strong>Qarshi</strong><span>va atrofi</span></div>
+    </div>
+  </section>
+
+  <!-- MUAMMO -->
+  <section class="section problems">
+    <div class="section-tag">Muammo</div>
+    <h2>Hozirgi yollash jarayoni juda murakkab</h2>
+    <div class="problem-cards">
+      <div class="problem-card">
+        <div class="prob-icon">😤</div>
+        <h3>Og'iz so'zi</h3>
+        <p>Ko'pincha tanish-bilishchilik orqali ishchi topiladi. Yangi odam qaydan topilsin?</p>
+      </div>
+      <div class="problem-card">
+        <div class="prob-icon">⏰</div>
+        <h3>Vaqt ketadi</h3>
+        <p>Bir kun ichida ishchi kerak, lekin topish haftalab cho'ziladi</p>
+      </div>
+      <div class="problem-card">
+        <div class="prob-icon">❓</div>
+        <h3>Ishonch yo'q</h3>
+        <p>Noma'lum odamni yollash xavfli — uning ishi qandayligini bilmaysan</p>
+      </div>
+      <div class="problem-card">
+        <div class="prob-icon">📍</div>
+        <h3>Masofa muammo</h3>
+        <p>Yaqin atrofdagi ishchilarni topish qiyin, uzoqdagilarga niqt to'lash kerak</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- YECHIM -->
+  <section class="section solution">
+    <div class="section-tag">Yechim</div>
+    <h2>TezIsh qanday ishlaydi?</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h3>Profil yarating</h3>
+          <p>Ishchi video/rasm orqali o'z mahoratini ko'rsatadi. Ish beruvchi kompaniya ma'lumotlarini kiritadi.</p>
+        </div>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <h3>E'lon yoki ariza</h3>
+          <p>Ish beruvchi e'lon joylaydi, ishchi yaqin masofadagi ishlarni ko'rib ariza beradi.</p>
+        </div>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h3>Bog'lanish & boshlanish</h3>
+          <p>Platforma ulaydi — telefon raqam almashib, bugun ishni boshlatish mumkin.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AFZALLIKLAR -->
+  <section class="section features">
+    <div class="section-tag">Afzalliklar</div>
+    <h2>Nima uchun TezIsh?</h2>
+    <div class="features-grid">
+      <div class="feature-card card-green">
+        <div class="feat-icon">⚡</div>
+        <h3>Tezlik</h3>
+        <p>O'rtacha 1 soat ichida mos ishchi yoki ish topiladi. Hech qanday kutish yo'q.</p>
+      </div>
+      <div class="feature-card card-blue">
+        <div class="feat-icon">📍</div>
+        <h3>Yaqin ishlar</h3>
+        <p>Faqat senga yaqin — mahalla, ko'cha yoki 5 km radiusidagi ishlar ko'rinadi.</p>
+      </div>
+      <div class="feature-card card-orange">
+        <div class="feat-icon">🎥</div>
+        <h3>Skill Proof</h3>
+        <p>Ishchi o'z ishini video yoki rasm bilan ko'rsatadi. Yollashdan oldin mahoratni ko'rasan.</p>
+      </div>
+      <div class="feature-card card-purple">
+        <div class="feat-icon">🤝</div>
+        <h3>Ishonch tizimi</h3>
+        <p>Har ish bajarilgandan so'ng reyting qoldiriladi. Yaxshi ishchilar doim yuqorida ko'rinadi.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta-section">
+    <div class="cta-box">
+      <h2>Bugun ish toping yoki ishchi toping</h2>
+      <p>Ro'yxatdan o'tish 2 daqiqa, bepul va oson</p>
+      <button class="btn btn-white" onclick="showPage('register')">🚀 Hoziroq boshlash</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="logo">Tez<span>Ish</span></div>
+    <p>Qarshi & Qashqadaryo uchun ishlab chiqilgan © 2025</p>
+  </footer>
+
+</div>
+
+<!-- ========== REGISTER: ROLE SELECT ========== -->
+<div id="register" class="page">
+  <div class="flow-header">
+    <button class="back-btn" onclick="showPage('landing-page')">← Orqaga</button>
+    <div class="logo">Tez<span>Ish</span></div>
+    <div></div>
+  </div>
+  <div class="flow-body">
+    <h2 class="flow-title">Siz kim sifatida kirmoqchisiz?</h2>
+    <p class="flow-sub">Kerakli variantni tanlang</p>
+    <div class="role-cards">
+      <div class="role-card worker" onclick="startFlow('worker')">
+        <div class="role-icon">🟢</div>
+        <h3>Ishchi sifatida kirish</h3>
+        <p>Ish qidiraman, bir kunlik yoki doimiy</p>
+        <div class="role-arrow">→</div>
+      </div>
+      <div class="role-card employer" onclick="startFlow('employer')">
+        <div class="role-icon">🔵</div>
+        <h3>Ish beruvchi sifatida kirish</h3>
+        <p>Ishchi topaman, bugun yoki yaqinda</p>
+        <div class="role-arrow">→</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== WORKER FLOW ========== -->
+<div id="worker-flow" class="page">
+  <div class="flow-header">
+    <button class="back-btn" id="worker-back-btn">← Orqaga</button>
+    <div class="logo">Tez<span>Ish</span></div>
+    <div class="progress-text" id="worker-progress">1 / 6</div>
+  </div>
+
+  <div class="flow-body">
+    <div class="progress-bar"><div class="progress-fill" id="worker-bar" style="width:16%"></div></div>
+
+    <!-- Step 1: Ism -->
+    <div class="step-panel active" id="w-step-1">
+      <div class="step-icon">👤</div>
+      <h2>Ismingiz nima?</h2>
+      <input class="input-field" type="text" placeholder="To'liq ismingiz" id="w-name" />
+      <button class="btn btn-primary" onclick="workerNext(2)">Davom etish →</button>
+    </div>
+
+    <!-- Step 2: Telefon -->
+    <div class="step-panel" id="w-step-2">
+      <div class="step-icon">📱</div>
+      <h2>Telefon raqamingiz</h2>
+      <input class="input-field" type="tel" placeholder="+998 90 123 45 67" id="w-phone" />
+      <button class="btn btn-primary" onclick="workerNext(3)">Davom etish →</button>
+    </div>
+
+    <!-- Step 3: Joylashuv -->
+    <div class="step-panel" id="w-step-3">
+      <div class="step-icon">📍</div>
+      <h2>Qayerda yashaysiz?</h2>
+      <select class="input-field" id="w-city">
+        <option value="">Shaharni tanlang</option>
+        <option>Qarshi shahri</option>
+        <option>Koson</option>
+        <option>Shahrisabz</option>
+        <option>G'uzor</option>
+        <option>Kamashi</option>
+        <option>Muborak</option>
+        <option>Nishon</option>
+        <option>Chiroqchi</option>
+        <option>Dehqonobod</option>
+        <option>Beshkent</option>
+      </select>
+      <input class="input-field" type="text" placeholder="Mahalla yoki ko'cha (ixtiyoriy)" id="w-district" style="margin-top:12px" />
+      <button class="btn btn-primary" onclick="workerNext(4)">Davom etish →</button>
+    </div>
+
+    <!-- Step 4: Ish turlari -->
+    <div class="step-panel" id="w-step-4">
+      <div class="step-icon">🛠️</div>
+      <h2>Qanday ishlar qilasiz?</h2>
+      <p class="step-sub">Bir yoki bir nechta tanlang</p>
+      <div class="tags-grid" id="w-skills-grid">
+        <div class="tag-btn" onclick="toggleTag(this)">Qurilish</div>
+        <div class="tag-btn" onclick="toggleTag(this)">Santexnik</div>
+        <div class="tag-btn" onclick="toggleTag(this)">Elektrik</div>
+        <div class="tag-btn" onclick="toggleTag(this)">Rassomlik</div>
+        <div class="tag-btn" onclick="toggleTag(this)">Haydovchi</div>
+        <div class="tag-btn" onclick="toggleTag(this)">Yuklash-tushirish</div>
+        <div class="tag-btn" onclick="toggleTag(this)">Tozalash</div>
+        <div class="tag-btn" onclick="toggleTag(this)">Qishloq ishlari</div>
+        <div class="tag-btn" onclick="toggleTag(this)">Payvandchi</div>
+        <div class="tag-btn" onclick="toggleTag(this)">Ustoz / o'qituvchi</div>
+        <div class="tag-btn" onclick="toggleTag(this)">Kompyuter</div>
+        <div class="tag-btn" onclick="toggleTag(this)">Boshqa</div>
+      </div>
+      <button class="btn btn-primary" onclick="workerNext(5)">Davom etish →</button>
+    </div>
+
+    <!-- Step 5: Tajriba -->
+    <div class="step-panel" id="w-step-5">
+      <div class="step-icon">⭐</div>
+      <h2>Tajriba darajangiz?</h2>
+      <div class="exp-cards">
+        <div class="exp-card" onclick="selectExp(this, 'Yangi boshlagan')">
+          <strong>🌱 Yangi boshlagan</strong>
+          <span>0–1 yil</span>
+        </div>
+        <div class="exp-card" onclick="selectExp(this, 'O\'rta')">
+          <strong>💪 O'rta</strong>
+          <span>1–3 yil</span>
+        </div>
+        <div class="exp-card" onclick="selectExp(this, 'Tajribali')">
+          <strong>🏆 Tajribali</strong>
+          <span>3+ yil</span>
+        </div>
+      </div>
+      <button class="btn btn-primary" onclick="workerNext(6)">Davom etish →</button>
+    </div>
+
+    <!-- Step 6: Skill Proof -->
+    <div class="step-panel" id="w-step-6">
+      <div class="step-icon">🎥</div>
+      <h2>Mahoratingizni ko'rsating</h2>
+      <p class="step-sub">Ixtiyoriy — video yoki rasm yuklang. Skill proof bilan profil 3x ko'p ko'riladi!</p>
+      <div class="upload-box" onclick="document.getElementById('w-file').click()">
+        <div class="upload-icon">📁</div>
+        <p>Video yoki rasm yuklash uchun bosing</p>
+        <span>MP4, MOV, JPG, PNG — max 50MB</span>
+        <input type="file" id="w-file" accept="video/*,image/*" style="display:none" onchange="showFileName(this,'w-file-name')" />
+        <div id="w-file-name" class="file-name"></div>
+      </div>
+      <button class="btn btn-primary" onclick="showWorkerDashboard()">✅ Profilni yaratish</button>
+      <button class="btn btn-ghost" onclick="showWorkerDashboard()">O'tkazib yuborish →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ========== EMPLOYER FLOW ========== -->
+<div id="employer-flow" class="page">
+  <div class="flow-header">
+    <button class="back-btn" id="employer-back-btn">← Orqaga</button>
+    <div class="logo">Tez<span>Ish</span></div>
+    <div class="progress-text" id="employer-progress">1 / 4</div>
+  </div>
+
+  <div class="flow-body">
+    <div class="progress-bar"><div class="progress-fill" id="employer-bar" style="width:25%"></div></div>
+
+    <!-- Step 1: Ism/Kompaniya -->
+    <div class="step-panel active" id="e-step-1">
+      <div class="step-icon">🏢</div>
+      <h2>Kompaniya yoki ismingiz</h2>
+      <input class="input-field" type="text" placeholder="Kompaniya nomi yoki to'liq ism" id="e-name" />
+      <button class="btn btn-primary" onclick="employerNext(2)">Davom etish →</button>
+    </div>
+
+    <!-- Step 2: Telefon -->
+    <div class="step-panel" id="e-step-2">
+      <div class="step-icon">📱</div>
+      <h2>Telefon raqamingiz</h2>
+      <input class="input-field" type="tel" placeholder="+998 90 123 45 67" id="e-phone" />
+      <button class="btn btn-primary" onclick="employerNext(3)">Davom etish →</button>
+    </div>
+
+    <!-- Step 3: Joylashuv -->
+    <div class="step-panel" id="e-step-3">
+      <div class="step-icon">📍</div>
+      <h2>Joylashuvingiz</h2>
+      <select class="input-field" id="e-city">
+        <option value="">Shaharni tanlang</option>
+        <option>Qarshi shahri</option>
+        <option>Koson</option>
+        <option>Shahrisabz</option>
+        <option>G'uzor</option>
+        <option>Kamashi</option>
+        <option>Muborak</option>
+        <option>Nishon</option>
+        <option>Chiroqchi</option>
+        <option>Dehqonobod</option>
+        <option>Beshkent</option>
+      </select>
+      <input class="input-field" type="text" placeholder="Aniq manzil (ixtiyoriy)" id="e-address" style="margin-top:12px" />
+      <button class="btn btn-primary" onclick="employerNext(4)">Davom etish →</button>
+    </div>
+
+    <!-- Step 4: Ish qo'shish -->
+    <div class="step-panel" id="e-step-4">
+      <div class="step-icon">📋</div>
+      <h2>Birinchi ish e'lonini qo'shing</h2>
+      <input class="input-field" type="text" placeholder="Ish nomi (masalan: Ustachi kerak)" id="e-job-title" />
+      <textarea class="input-field" placeholder="Ish tavsifi" id="e-job-desc" rows="3"></textarea>
+      <div class="row-inputs">
+        <input class="input-field" type="number" placeholder="Nechta odam?" id="e-count" />
+        <input class="input-field" type="text" placeholder="Qancha vaqt? (1 kun)" id="e-duration" />
+      </div>
+      <input class="input-field" type="text" placeholder="To'lov (masalan: 150 000 so'm/kun)" id="e-salary" />
+      <button class="btn btn-primary" onclick="showEmployerDashboard()">✅ Hisob yaratish</button>
+    </div>
+  </div>
+</div>
+
+<!-- ========== WORKER DASHBOARD ========== -->
+<div id="worker-dashboard" class="page">
+  <div class="dash-header">
+    <div class="logo">Tez<span>Ish</span></div>
+    <div class="dash-avatar">👤</div>
+  </div>
+
+  <div class="dash-body">
+    <div class="dash-welcome">
+      <h2>Salom, <span id="dash-worker-name">Foydalanuvchi</span>! 👋</h2>
+      <p>Bugungi ishlar</p>
+    </div>
+
+    <div class="dash-tabs">
+      <button class="tab active" onclick="switchTab(this, 'near-jobs')">📍 Yaqin</button>
+      <button class="tab" onclick="switchTab(this, 'all-jobs')">📋 Barchasi</button>
+      <button class="tab" onclick="switchTab(this, 'my-applies')">✅ Arizalarim</button>
+    </div>
+
+    <div id="near-jobs" class="tab-content active">
+      <div class="job-card">
+        <div class="job-top">
+          <span class="job-badge urgent">🔥 Bugun</span>
+          <span class="job-dist">📍 0.8 km</span>
+        </div>
+        <h3>Qurilish yordamchisi kerak</h3>
+        <p>Yangi bino qurilishi — g'isht terish, qorishmа va boshqa yordamchi ishlar</p>
+        <div class="job-meta">
+          <span>👥 3 kishi</span>
+          <span>⏱ 5 kun</span>
+          <span class="job-pay">💰 200 000 so'm/kun</span>
+        </div>
+        <button class="btn btn-green apply-btn" onclick="applyJob(this)">Ariza berish</button>
+      </div>
+
+      <div class="job-card">
+        <div class="job-top">
+          <span class="job-badge">📅 Erta</span>
+          <span class="job-dist">📍 1.5 km</span>
+        </div>
+        <h3>Santexnik ustasi</h3>
+        <p>Uy-joydagi quvur almashtirish va ta'mirlash ishlari</p>
+        <div class="job-meta">
+          <span>👥 1 kishi</span>
+          <span>⏱ 1 kun</span>
+          <span class="job-pay">💰 350 000 so'm</span>
+        </div>
+        <button class="btn btn-green apply-btn" onclick="applyJob(this)">Ariza berish</button>
+      </div>
+
+      <div class="job-card">
+        <div class="job-top">
+          <span class="job-badge urgent">🔥 Bugun</span>
+          <span class="job-dist">📍 2.1 km</span>
+        </div>
+        <h3>Haydovchi kerak</h3>
+        <p>Yuk tashish, Qarshi → Koson marshrutida. O'z mashinasi bo'lishi shart emas</p>
+        <div class="job-meta">
+          <span>👥 2 kishi</span>
+          <span>⏱ 1 kun</span>
+          <span class="job-pay">💰 180 000 so'm</span>
+        </div>
+        <button class="btn btn-green apply-btn" onclick="applyJob(this)">Ariza berish</button>
+      </div>
+    </div>
+
+    <div id="all-jobs" class="tab-content">
+      <div class="job-card">
+        <div class="job-top">
+          <span class="job-badge">📅 Keyingi hafta</span>
+          <span class="job-dist">📍 4.3 km</span>
+        </div>
+        <h3>Tozalovchi xodim</h3>
+        <p>Ofis binosi va ombor tozalash ishlari, haftalik</p>
+        <div class="job-meta">
+          <span>👥 4 kishi</span>
+          <span>⏱ 7 kun</span>
+          <span class="job-pay">💰 120 000 so'm/kun</span>
+        </div>
+        <button class="btn btn-green apply-btn" onclick="applyJob(this)">Ariza berish</button>
+      </div>
+    </div>
+
+    <div id="my-applies" class="tab-content">
+      <div class="empty-state">
+        <div class="empty-icon">📭</div>
+        <p>Hali ariza bermagansiz</p>
+        <span>Yuqoridagi ishlardan biriga ariza bering!</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom-nav">
+    <button class="nav-btn active">🏠<span>Bosh sahifa</span></button>
+    <button class="nav-btn">🔍<span>Qidirish</span></button>
+    <button class="nav-btn">📋<span>Arizalarim</span></button>
+    <button class="nav-btn">👤<span>Profil</span></button>
+  </div>
+</div>
+
+<!-- ========== EMPLOYER DASHBOARD ========== -->
+<div id="employer-dashboard" class="page">
+  <div class="dash-header">
+    <div class="logo">Tez<span>Ish</span></div>
+    <div class="dash-avatar employer-av">🏢</div>
+  </div>
+
+  <div class="dash-body">
+    <div class="dash-welcome">
+      <h2>Salom, <span id="dash-employer-name">Kompaniya</span>! 👋</h2>
+      <p>Ishchi boshqaruvi</p>
+    </div>
+
+    <button class="btn btn-blue add-job-btn" onclick="showAddJobModal()">+ Yangi ish e'loni qo'shish</button>
+
+    <div class="dash-tabs">
+      <button class="tab active" onclick="switchTab(this, 'my-jobs')">📋 E'lonlarim</button>
+      <button class="tab" onclick="switchTab(this, 'applications')">📥 Arizalar</button>
+    </div>
+
+    <div id="my-jobs" class="tab-content active">
+      <div class="job-card employer-job">
+        <div class="job-status-row">
+          <h3>Qurilish yordamchisi</h3>
+          <span class="status-badge active">Faol</span>
+        </div>
+        <div class="job-meta">
+          <span>👥 3 kishi kerak</span>
+          <span>⏱ 5 kun</span>
+          <span class="job-pay">💰 200 000/kun</span>
+        </div>
+        <div class="employer-job-actions">
+          <button class="btn-sm btn-outline" onclick="showApplications()">📥 8 ariza</button>
+          <button class="btn-sm btn-danger">❌ Yopish</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="applications" class="tab-content">
+      <div class="applicant-card" onclick="showWorkerProfile()">
+        <div class="applicant-left">
+          <div class="applicant-avatar">👷</div>
+          <div class="applicant-info">
+            <strong>Sarvar Toshmatov</strong>
+            <span>Qurilish · 3+ yil tajriba</span>
+            <span class="applicant-dist">📍 1.2 km</span>
+          </div>
+        </div>
+        <div class="applicant-right">
+          <div class="skill-proof-badge">🎥 Video bor</div>
+          <div class="star-rating">⭐ 4.8</div>
+        </div>
+      </div>
+
+      <div class="applicant-card" onclick="showWorkerProfile()">
+        <div class="applicant-left">
+          <div class="applicant-avatar">👷</div>
+          <div class="applicant-info">
+            <strong>Jasur Rahimov</strong>
+            <span>Qurilish · 1–3 yil tajriba</span>
+            <span class="applicant-dist">📍 2.4 km</span>
+          </div>
+        </div>
+        <div class="applicant-right">
+          <div class="skill-proof-badge photo">📷 Rasm bor</div>
+          <div class="star-rating">⭐ 4.5</div>
+        </div>
+      </div>
+
+      <div class="applicant-card" onclick="showWorkerProfile()">
+        <div class="applicant-left">
+          <div class="applicant-avatar">👷</div>
+          <div class="applicant-info">
+            <strong>Otabek Mirzayev</strong>
+            <span>Qurilish · Yangi boshlagan</span>
+            <span class="applicant-dist">📍 0.6 km</span>
+          </div>
+        </div>
+        <div class="applicant-right">
+          <div class="skill-proof-badge none">📋 Proof yo'q</div>
+          <div class="star-rating">⭐ —</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom-nav">
+    <button class="nav-btn active">🏠<span>Bosh sahifa</span></button>
+    <button class="nav-btn">📋<span>E'lonlar</span></button>
+    <button class="nav-btn">📥<span>Arizalar</span></button>
+    <button class="nav-btn">⚙️<span>Sozlamalar</span></button>
+  </div>
+</div>
+
+<!-- ========== WORKER PROFILE MODAL ========== -->
+<div id="worker-profile-modal" class="modal-overlay" onclick="closeModal(event)">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModalById('worker-profile-modal')">✕</button>
+    <div class="profile-header">
+      <div class="profile-big-avatar">👷</div>
+      <h2>Sarvar Toshmatov</h2>
+      <p>Qurilish ustasi · Qarshi, Yangi mahalla</p>
+      <div class="profile-rating">⭐ 4.8 <span>(12 baho)</span></div>
+    </div>
+    <div class="profile-tags">
+      <span class="tag-btn selected">Qurilish</span>
+      <span class="tag-btn selected">G'isht terish</span>
+      <span class="tag-btn selected">Qorishma</span>
+    </div>
+    <div class="profile-proof">
+      <h4>🎥 Skill Proof</h4>
+      <div class="proof-thumb">▶ Video ko'rish</div>
+    </div>
+    <div class="profile-actions">
+      <button class="btn btn-green">✅ Yollash</button>
+      <button class="btn btn-outline">📞 Bog'lanish</button>
+    </div>
+  </div>
+</div>
+
+<!-- ========== ADD JOB MODAL ========== -->
+<div id="add-job-modal" class="modal-overlay" onclick="closeModal(event)">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModalById('add-job-modal')">✕</button>
+    <h2>Yangi ish e'loni</h2>
+    <input class="input-field" type="text" placeholder="Ish nomi" />
+    <textarea class="input-field" placeholder="Tavsif" rows="3"></textarea>
+    <div class="row-inputs">
+      <input class="input-field" type="number" placeholder="Odam soni" />
+      <input class="input-field" type="text" placeholder="Muddat" />
+    </div>
+    <input class="input-field" type="text" placeholder="To'lov miqdori" />
+    <button class="btn btn-blue" onclick="closeModalById('add-job-modal')">📢 E'lon qilish</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
